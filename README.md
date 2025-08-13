@@ -11,7 +11,7 @@ Display current ON/OFF state for each pin.
 * Responsive Button Interface: Uses minimal CSS styling for clear ON (green) and OFF (gray) buttons, easily accessible from mobile devices.
 * Instant Response: HTTP requests directly toggle GPIO states without delays.
 
-# Configuration
+### Configuration
 Before uploading the code, adjust these settings in the sketch:
 * Wi-Fi Credentials: Update ssid and password for the ESP32’s Access Point.
 * GPIO Pins: Ensure ledPin02 and ledPin04 match your connected devices.
